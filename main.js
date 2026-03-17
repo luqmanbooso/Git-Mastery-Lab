@@ -1,0 +1,1 @@
+console.log("Hello User! Welcome to the Dummy App.");
